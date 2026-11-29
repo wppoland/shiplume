@@ -28,19 +28,19 @@ return [
         ],
         [
             'en' => ['title' => 'Per-zone goals', 'desc' => 'Different free-shipping thresholds matched to the customer\'s shipping zone instead of a global minimum.'],
-            'pl' => ['title' => 'Cele per strefa', 'desc' => 'Różne progi darmowej wysyłki dopasowane do strefy wysyłki klienta zamiast globalnego minimum.'],
+            'pl' => ['title' => 'Progi dla stref wysyłki', 'desc' => 'Różne progi darmowej wysyłki dopasowane do strefy wysyłki klienta zamiast globalnego minimum.'],
         ],
         [
             'en' => ['title' => 'Tiered rewards', 'desc' => 'Chain up to three cart-total milestones with messages and bar markers.'],
-            'pl' => ['title' => 'Nagrody progowe', 'desc' => 'Łańcuch do trzech kamieni milowych wartości koszyka z komunikatami i znacznikami na pasku.'],
+            'pl' => ['title' => 'Nagrody progowe', 'desc' => 'Do trzech kolejnych progów wartości koszyka, z komunikatami i znacznikami na pasku.'],
         ],
         [
             'en' => ['title' => 'Conversion analytics', 'desc' => 'Track bar views and threshold hits per placement on WooCommerce > Shiplume Analytics.'],
-            'pl' => ['title' => 'Analityka konwersji', 'desc' => 'Zliczaj wyświetlenia paska i osiągnięcia progu per miejsce na WooCommerce > Shiplume Analytics.'],
+            'pl' => ['title' => 'Analityka konwersji', 'desc' => 'Zliczaj wyświetlenia paska i osiągnięcia progu dla każdego miejsca wyświetlania, na ekranie WooCommerce > Shiplume Analytics.'],
         ],
         [
             'en' => ['title' => 'PRO settings', 'desc' => 'Enable the floating bar, per-zone goals and tiered rewards under WooCommerce > Shiplume Pro.'],
-            'pl' => ['title' => 'Ustawienia PRO', 'desc' => 'Włącz pływający pasek, progi per strefa i nagrody progowe w WooCommerce > Shiplume Pro.'],
+            'pl' => ['title' => 'Ustawienia PRO', 'desc' => 'Włącz pływający pasek, progi dla stref i nagrody progowe na ekranie WooCommerce > Shiplume Pro.'],
         ],
     ],
 ];
