@@ -1,6 +1,6 @@
 === Shiplume - Shipping Progress Bar for WooCommerce ===
 Contributors: motylanogha
-Tags: free shipping bar, free shipping, shipping bar, progress bar, free shipping progress bar
+Tags: free shipping bar, free shipping, woocommerce free shipping, shipping bar, progress bar
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
