@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: Nudge - Free Shipping Progress Bar for WooCommerce "
 "0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/shiplume\n"
-"POT-Creation-Date: 2026-11-26T13:47:25+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:47:38+00:00\n"
 "PO-Revision-Date: 2026-06-16T20:23:00+00:00\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: German <de@li.org>\n"
@@ -296,6 +296,12 @@ msgstr ""
 #: templates/progress-bar.php:58
 msgid "Progress towards free shipping"
 msgstr "Fortschritte in Richtung kostenlosem Versand"
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:411
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
 
 #~ msgid "Show the bar on the cart page, above the totals."
 #~ msgstr "Zeige die Leiste auf der Warenkorbseite über den Gesamtsummen an."

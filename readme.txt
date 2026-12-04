@@ -167,6 +167,12 @@ Shiplume does not connect to any external service. It does not send analytics, r
 
 Shiplume is fully translatable and ships the `shiplume.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Shiplume stores its settings in your WordPress database; it holds no visitor data, sets no cookies and sends nothing off-site.
+
+Full details: [plogins.com/shiplume/privacy/](https://plogins.com/shiplume/privacy/)
+
 == Changelog ==
 
 = 1.2.12 =
