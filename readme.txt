@@ -5,7 +5,7 @@ Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
 Requires Plugins: woocommerce
-Stable tag: 1.2.12
+Stable tag: 1.2.13
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -174,6 +174,9 @@ Shiplume stores its settings in your WordPress database; it holds no visitor dat
 Full details: [plogins.com/shiplume/privacy/](https://plogins.com/shiplume/privacy/)
 
 == Changelog ==
+
+= 1.2.13 =
+* Privacy notice: readme privacy section and a pointer in the WordPress privacy policy guide.
 
 = 1.2.12 =
 * Removed an unused field from the PRO notice config that still carried old release wording.
