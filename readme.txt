@@ -65,6 +65,8 @@ Source code and bug reports live on GitHub: [github.com/wppoland/shiplume](https
 * [Sojlo - Minimum Order for WooCommerce](https://plogins.com/sojlo/) - below Sojlo's minimum order total, the bar says "Add X more to reach the minimum order of Y." instead of the free-shipping message.
 * [Prenejo - Local Pickup for WooCommerce](https://plogins.com/prenejo/) - the bar is hidden while a local pickup method is chosen, and comes back when the shopper picks delivery. This keys off WooCommerce local pickup, so it works without Prenejo too.
 
+Reporting a security issue: email security@wppoland.com, and under our [coordinated disclosure policy](https://plogins.com/security/) we acknowledge reports within 72 hours, assess within 5 working days, and aim to patch or withdraw a confirmed critical issue within 7 days. Security updates are provided for 5 years from the release of each major version.
+
 == Shiplume Pro ==
 
 Shiplume Pro is a separate paid plugin that extends Shiplume.
